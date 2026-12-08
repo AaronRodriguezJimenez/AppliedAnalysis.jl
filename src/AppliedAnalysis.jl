@@ -1,22 +1,25 @@
 #=  This is the main module of the package
 USAGE Instructions
 1.-  Initialize REPL
-2.- type ], then dev ., then activate . this will declare that you are developing this MyFirstPackage
-3.- then in julia> type using Revise and using MyFirstPackage
+2.- type ], then dev ., then activate . this will declare that you are developing this AppliedAnalysis
+3.- then in julia> type using Revise and using AppliedAnalysis
 This will allow you to have access to whateve you define in the module
 don't forget to save all changes. If there are non declaration errors,
 restart the REPL and repeat steps 2 and 3.
 
 If nothing works, try to rease data from cache:
-In the bash terminal: rm -rf ~/.julia/compiled/v1.11/MyFirstPackage
+In the bash terminal: rm -rf ~/.julia/compiled/v1.11/AppliedAnalysis
 And restart everything.
 =# 
 
 module AppliedAnalysis
 
+using Plots
+using DifferentialEquations
+
 include("MathTools.jl") # Include submodules
 using .MathTools  # Bring submodules into scope
-using Plots
+
 
 export greet, plot_xy, add_numbers, multiply_arrays
 export factorial_iter, approx_derivative, integrate_trapezoid, solve_quadratic

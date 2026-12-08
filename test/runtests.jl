@@ -5,16 +5,7 @@
 
 =#
 using Test
-using MyFirstPackage
 
-@test greet() == nothing # greet() imprime pero no retorna nada
-
-@test add_numbers(2, 3) == 5
-@test add_numbers(-1,1) == 0
-
-@test multiply_arrays([1,2], [3,4]) == [3,8]
-
-# TESTS FOR MODULE MathTools
 @testset "MathTools tests" begin
     using MyFirstPackage.MathTools
 

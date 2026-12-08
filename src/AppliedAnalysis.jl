@@ -16,6 +16,7 @@ module AppliedAnalysis
 
 using Plots
 using DifferentialEquations
+using LinearAlgebra
 
 include("MathTools.jl") # Include submodules
 using .MathTools  # Bring submodules into scope

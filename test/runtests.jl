@@ -1,13 +1,7 @@
-#=
- USAGE: 
- julia> ]
-(MyFirstPackage) pkg> test
-
-=#
 using Test
 
 @testset "MathTools tests" begin
-    using MyFirstPackage.MathTools
+    using AppliedAnalysis.MathTools
 
     @test factorial_iter(5) == 120
     @test isapprox(approx_derivative(sin, 0.0), cos(0.0); atol=1e-5)
